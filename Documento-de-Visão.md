@@ -6,7 +6,7 @@
 ### Recursos do produto 
 ## O software oferece um sistema de mensagens onde os professores podem se comunicar e combinar os horários de uso dos laboratórios.
 
-#####  Posição
+###   Posição
 ##  Oportunidade
 | Primeiro cabeçalho  |  Segundo cabeçalho  |
 | ------------------- | ------------------- |
