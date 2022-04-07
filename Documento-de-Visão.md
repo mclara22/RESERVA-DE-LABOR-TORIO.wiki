@@ -10,6 +10,12 @@
 |  O que afeta?       | Não ter acesso  aos laboratórios no dia e horário em que precisar   |
 |  Impacto            |  Conflito entre os professores  |
 |  Solução            |  Colocar um chat para que os professores possam negociar entre a reserva de laboratórios |
+ 
+| Primeiro cabeçalho  |  Segundo cabeçalho  |
+| ------------------- | ------------------- |
+|  O que afeta?     |  A eliminação das aulas de outro, professor |
+|  Impacto        |  A falta de informações de qual laboratório está sendo utilizado |
+|  Solução |  Criar um desing social,contendo desenhos ilustrativos para as opções dadas |
 
 #  Instrução de posição do produto
 ## Perspectiva do Produto
