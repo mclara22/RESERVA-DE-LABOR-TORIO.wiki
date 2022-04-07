@@ -5,21 +5,24 @@
 
 #   Posição
 ### Oportunidade
-| Primeiro cabeçalho  |  Segundo cabeçalho  |
+| Problema            |  Segundo cabeçalho  |
 | ------------------- | ------------------- |
 |  O que afeta?       | Não ter acesso  aos laboratórios no dia e horário em que precisar   |
 |  Impacto            |  Conflito entre os professores  |
 |  Solução            |  Colocar um chat para que os professores possam negociar entre a reserva de laboratórios |
  
-| Primeiro cabeçalho  |  Segundo cabeçalho  |
+| Problema            |  Segundo cabeçalho  |
 | ------------------- | ------------------- |
-|  O que afeta?     |  A eliminação das aulas de outro, professor |
-|  Impacto        |  A falta de informações de qual laboratório está sendo utilizado |
-|  Solução |  Criar um desing social,contendo desenhos ilustrativos para as opções dadas |
+|  O que afeta?       |  A eliminação das aulas de outro, professor |
+|  Impacto            |  A falta de informações de qual laboratório está sendo utilizado |
+|  Solução            |  Criar um desing social,contendo desenhos ilustrativos para as opções dadas |
 
 #  Instrução de posição do produto
 ## Perspectiva do Produto
 ### O sistema irá oferecer uma melhor maneira de utilização dos laboratórios.
 ##    Recursos do produto 
-### Criação do chat
+### 1. Criação do chat
 ### O software oferece um sistema de mensagens onde os professores podem se comunicar e combinar os horários de uso dos laboratórios.
+### 1.2 Desing Social
+### Ter um design social, apenas contendo desenhos ilustrativos para evitar divergência entre os professores por conta das reservar dos laboratórios
+
