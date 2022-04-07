@@ -1,4 +1,4 @@
-#1.   Introdução
+#  1.Introdução
 ##   1.1 Propósito
 ###  Este documento tem como objetivo, definir e organizar as características sobre o desenvolvimento de reserva de laboratório. 
 ##  1.2  Escopo
