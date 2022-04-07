@@ -4,7 +4,7 @@
 # 1.2  Escopo
 ###   O software irá oferecer uma maneira eficiente de controlar as reservas dos laboratórios na instituição, também vai mostrar os laboratórios disponíveis, em qual hora, data e nome dos professores.
 
-#   Posição
+# 1.3  Posição
 ### Oportunidade
 | Problema            |  Segundo cabeçalho  |
 | ------------------- | ------------------- |
@@ -18,12 +18,12 @@
 |  Impacto            |  A falta de informações de qual laboratório está sendo utilizado |
 |  Solução            |  Criar um desing social,contendo desenhos ilustrativos para as opções dadas |
 
-# 1.3 Instrução de posição do produto
-## 1.4 Perspectiva do Produto
+# 1.4 Instrução de posição do produto
+## 1.5 Perspectiva do Produto
 ### O sistema irá oferecer uma melhor maneira de utilização dos laboratórios.
-##  1.5  Recursos do produto 
-### 1.6 Criação do chat
+##  1.6  Recursos do produto 
+### 1.7 Criação do chat
 ### O software oferece um sistema de mensagens onde os professores podem se comunicar e combinar os horários de uso dos laboratórios.
-### 1.7 Desing Social
+### 1.8 Desing Social
 ### Ter um design social, apenas contendo desenhos ilustrativos para evitar divergência entre os professores por conta das reservar dos laboratórios
 
