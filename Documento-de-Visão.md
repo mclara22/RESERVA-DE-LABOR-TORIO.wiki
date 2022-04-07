@@ -1,11 +1,11 @@
-#  Introdução
+#1.   Introdução
 ##   1.1 Propósito
 ###  Este documento tem como objetivo, definir e organizar as características sobre o desenvolvimento de reserva de laboratório. 
 ##  1.2  Escopo
 ###   O software irá oferecer uma maneira eficiente de controlar as reservas dos laboratórios na instituição, também vai mostrar os laboratórios disponíveis, em qual hora, data e nome dos professores.
 
 ##  1.3  Posição
-### 2. Oportunidade
+##  2. Oportunidade
 | Problema            |  Segundo cabeçalho  |
 | ------------------- | ------------------- |
 |  O que afeta?       | Não ter acesso  aos laboratórios no dia e horário em que precisar   |
