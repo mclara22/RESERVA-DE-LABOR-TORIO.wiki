@@ -10,6 +10,6 @@
 ### Oportunidade
 | Primeiro cabeçalho  |  Segundo cabeçalho  |
 | ------------------- | ------------------- |
-|  O que afeta?       | Não ter acesso aos laboratórios no dia e horário em que precisar   |
+|  O que afeta?       | Não ter acesso laboratórios no dia e horário em que precisar   |
 |  Impacto            |  Conflito entre os professores  |
 |  Solução             |  Colocar um chat para que os professores possam negociar entre a reserva de laboratórios |
