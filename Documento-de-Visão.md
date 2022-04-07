@@ -15,4 +15,5 @@
 ## Perspectiva do Produto
 ### O sistema irá oferecer uma melhor maneira de utilização dos laboratórios.
 ##    Recursos do produto 
+### Criação do chat
 ### O software oferece um sistema de mensagens onde os professores podem se comunicar e combinar os horários de uso dos laboratórios.
