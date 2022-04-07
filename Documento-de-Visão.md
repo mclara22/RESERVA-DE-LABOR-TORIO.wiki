@@ -18,12 +18,12 @@
 |  Impacto            |  A falta de informações de qual laboratório está sendo utilizado |
 |  Solução            |  Criar um desing social,contendo desenhos ilustrativos para as opções dadas |
 
-##  1.4 Instrução de posição do produto
-## 1.5 Perspectiva do Produto
+##  2. Instrução de posição do produto
+## 2.1 Perspectiva do Produto
 ### O sistema irá oferecer uma melhor maneira de utilização dos laboratórios.
-##  1.6  Recursos do produto 
-### 1.7 Criação do chat
+##  2.2  Recursos do produto 
+### 2.3 Criação do chat
 ### O software oferece um sistema de mensagens onde os professores podem se comunicar e combinar os horários de uso dos laboratórios.
-### 1.8 Desing Social
+### 2.4 Desing Social
 ### Ter um design social, apenas contendo desenhos ilustrativos para evitar divergência entre os professores por conta das reservar dos laboratórios
 
