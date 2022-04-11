@@ -28,7 +28,7 @@ A forma como se dá o controle dos horários das reservas de laboratórios na in
 ##  2.3  Recursos do produto 
  ### Criação do chat
  O software oferece um sistema de mensagens onde os professores podem se comunicar e combinar os horários de uso dos laboratórios.
-## 2.5 Desing Social
+###  Desing Social
  Ter um design social, apenas contendo desenhos ilustrativos para evitar divergência entre os professores por conta das reservar dos laboratórios.
 
 
