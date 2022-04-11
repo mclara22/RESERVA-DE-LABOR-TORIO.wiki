@@ -10,9 +10,9 @@ Este documento descreve os detalhes sobre as características do software Reserv
 ## 2.1 Oportunidade
 | Problema            |  A falha de não ter as informações sobre os laboratórios|
 | ------------------- | ------------------- |
-|  O que afeta?       | Não ter acesso  aos laboratórios no dia e horário em que precisar   |
-|  Impacto            |  Conflito entre os professores  |
-|  Solução            |  Colocar um chat para que os professores possam negociar entre a reserva de laboratórios |
+|  O que afeta?       | Não ter acesso  as informações no dia e horário em que precisar   |
+|  Impacto            |  Conflito nas atividades de cada professor  |
+|  Solução            |  criação de um sistema para o gerenciamento dos horários entre os professores |
  
 | Problema            | A dificuldade no controle das informações  |
 | ------------------- | ------------------- |
