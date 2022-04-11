@@ -18,7 +18,7 @@ Este documento descreve os detalhes sobre as características do software Reserv
 | ------------------- | ------------------- |
 |  O que afeta?       |  As aulas e o uso do laboratório |
 |  Impacto            |  Ausência da aulas |
-|  Solução            |  Uma pagina que solicitasse reserva informando os dias e horários  |
+|  Solução            |  Um ambiente que possibilitasse solicitar a reserva informando os dias e horários   |
 
 ##  2.1 Instrução de posição do produto
 ## 2.2 Perspectiva do Produto
