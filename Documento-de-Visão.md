@@ -2,9 +2,9 @@
 ##   1.1 Propósito
 Este documento tem como objetivo, definir e organizar as características sobre o desenvolvimento de reserva de laboratório. 
 ##  1.2  Escopo
-###   O software irá oferecer uma maneira eficiente de controlar as reservas dos laboratórios na instituição, também vai mostrar os laboratórios disponíveis, em qual hora, data e nome dos professores.
+  O software irá oferecer uma maneira eficiente de controlar as reservas dos laboratórios na instituição, também vai mostrar os laboratórios disponíveis, em qual hora, data e nome dos professores.
 ## 1.3 Visão geral 
-### Este documento descreve os detalhes sobre as características do software Reserva de laboratório da instituição a ser desenvolvido, especificando as finalidades que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
+Este documento descreve os detalhes sobre as características do software Reserva de laboratório da instituição a ser desenvolvido, especificando as finalidades que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 
 ##  2. Posição
 ## 2.1 Oportunidade
@@ -22,11 +22,11 @@ Este documento tem como objetivo, definir e organizar as características sobre 
 
 ##  2.1 Instrução de posição do produto
 ## 2.2 Perspectiva do Produto
-### O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos professores.
+ O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos professores.
 ##  2.3  Recursos do produto 
 ##  2.4 Criação do chat
 ### O software oferece um sistema de mensagens onde os professores podem se comunicar e combinar os horários de uso dos laboratórios.
 ## 2.5 Desing Social
-### Ter um design social, apenas contendo desenhos ilustrativos para evitar divergência entre os professores por conta das reservar dos laboratórios.
+ Ter um design social, apenas contendo desenhos ilustrativos para evitar divergência entre os professores por conta das reservar dos laboratórios.
 
 
