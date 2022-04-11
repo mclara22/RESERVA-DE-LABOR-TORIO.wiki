@@ -12,7 +12,7 @@
 |  Impacto            |  Conflito entre os professores  |
 |  Solução            |  Colocar um chat para que os professores possam negociar entre a reserva de laboratórios |
  
-| Problema            |   |
+| Problema            | A dificuldade no controle das informações  |
 | ------------------- | ------------------- |
 |  O que afeta?       |  A eliminação das aulas de outro professor |
 |  Impacto            |  A falta de informações de qual laboratório está sendo utilizado |
