@@ -3,6 +3,8 @@
 ###  Este documento tem como objetivo, definir e organizar as características sobre o desenvolvimento de reserva de laboratório. 
 ##  1.2  Escopo
 ###   O software irá oferecer uma maneira eficiente de controlar as reservas dos laboratórios na instituição, também vai mostrar os laboratórios disponíveis, em qual hora, data e nome dos professores.
+## 1.3 Visão geral 
+### Este documento descreve os detalhes sobre as características do software Reserva de laboratório da instituição a ser desenvolvido, especificando qual a finalidade que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 
 ##  2. Posição
 ## 2.1 Oportunidade
