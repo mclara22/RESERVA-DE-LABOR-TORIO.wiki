@@ -7,7 +7,7 @@ Este documento tem como objetivo, definir e organizar as características sobre 
 Este documento descreve os detalhes sobre as características do software Reserva de laboratório da instituição a ser desenvolvido, especificando as finalidades que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 
 ##  2. Posição
-## 2.1 Oportunidade
+## 2.1 Oportunidade de negócios
 | Problema séria?           |  A falha de não ter as informações sobre os laboratórios|
 | ------------------- | ------------------- |
 |  O que afeta?       | Não ter acesso  aos laboratórios no dia e horário em que precisar   |
