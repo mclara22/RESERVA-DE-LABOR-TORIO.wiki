@@ -12,7 +12,7 @@ Este documento descreve os detalhes sobre as características do software Reserv
 | ------------------- | ------------------- |
 |  O que afeta?       | Não ter acesso  aos laboratórios no dia e horário em que precisar   |
 |  Impacto            |  Má gerencia dos laboratórios |
-|  Solução            |  Ter um ambiente no software possa consultar a visualização  das aulas dos professores  e dos dias e horários e os |
+|  Solução            |  Ter um ambiente no software possa consultar a visualização  das aulas dos professores  |
  
 | Problema séria?           | A dificuldade de reservar os laboratórios  |
 | ------------------- | ------------------- |
