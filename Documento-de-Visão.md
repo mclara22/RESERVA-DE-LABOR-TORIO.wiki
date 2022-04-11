@@ -9,7 +9,7 @@ Este documento descreve os detalhes sobre as características do software Reserv
 ##  2. Posição
 ## 2.1 Oportunidade de negócios
 A forma como se dá o controle dos horários das reservas de laboratórios na instituição, não se adequa as horários dos professores. isso se deve a má gestão por parte dos gestores.
-nosso projeto visa solucionar este problema por meio  de um software que irá solucionar o problema dos horários.
+Nosso projeto visa solucionar este problema por meio  de um software que irá solucionar o problema dos horários.
 ## 2.2 Instrução do problema
 | Problema séria?           |  A falha de não ter as informações sobre os laboratórios|
 | ------------------- | ------------------- |
