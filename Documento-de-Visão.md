@@ -20,7 +20,7 @@
 
 ##  2.1 Instrução de posição do produto
 ## 2.2 Perspectiva do Produto
-### O sistema irá oferecer uma melhor maneira de utilização dos laboratórios.
+### O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos professores.
 ##  2.3  Recursos do produto 
 ##  2.4 Criação do chat
 ### O software oferece um sistema de mensagens onde os professores podem se comunicar e combinar os horários de uso dos laboratórios.
