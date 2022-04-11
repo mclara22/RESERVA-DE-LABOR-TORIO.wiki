@@ -1,8 +1,8 @@
 #  1.Introdução
-##   1.1 Propósito
+##   1.1 Propósito 
 Este documento tem como objetivo, definir e organizar as características sobre o desenvolvimento de um software para a reserva de laboratório. 
-##  1.2  Escopo
-  O software irá oferecer uma maneira eficiente de controlar as reservas dos laboratórios na instituição.Além disso também vai mostrar os laboratórios disponíveis, em qual hora, data e nome dos professores.
+##  1.2  Escopo do produto
+  O software irá oferecer uma maneira eficiente de controlar as reservas dos laboratórios na instituição.Além disso também sera possível mostrar os laboratórios disponíveis, em qual hora, data e nome dos professores.
 ## 1.3 Visão geral 
 Este documento descreve os detalhes sobre as características do software Reserva de laboratório da instituição a ser desenvolvido, especificando as finalidades que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 
@@ -18,7 +18,7 @@ Este documento descreve os detalhes sobre as características do software Reserv
 | ------------------- | ------------------- |
 |  O que afeta?       |  As aulas e o uso do laboratório |
 |  Impacto            |  Ausência da aulas |
-|  Solução            |  Uma pagina que solicitasse reserva informando os dias e horários que   |
+|  Solução            |  Uma pagina que solicitasse reserva informando os dias e horários  |
 
 ##  2.1 Instrução de posição do produto
 ## 2.2 Perspectiva do Produto
