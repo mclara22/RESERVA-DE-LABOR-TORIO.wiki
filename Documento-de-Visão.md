@@ -33,6 +33,20 @@ A forma como se dá o controle dos horários das reservas de laboratórios na in
 ## 3.0 Descrições da parte interessada e do usuário
 ## 3.1 Resumo da parte interessada
 | Nome | Descrição | Responsabilidades |
+|---|--- | --- |
+| Equipe de desenvolvimento |  Estudantes do IFPI campus angical.| Desenvolver e Implementar o software. |
+| Equipe de Gestão de Projeto| Estudantes do IFPI campus angical.| Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
+|  Clientes | Centro do IFPI  campus angical.| Disponibilizar informações sobre os horários de uso dos laboratórios.|
+## 3.2 Resumo do usuário 
+| Nome | Descrição |
+|--|--|
+| Alunos | Utilizará o software para saber sobre o funcionamento dos laboratórios. | 
+| Servidor técnico | Executa funções de gerenciamento técnico. 
+| Servidor docente| Executa funções de gerenciamento|
+## 4.0 Visão geral do produto
+###  4.1 Perspectiva do Produto
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar o gerenciamento dos uso dos laboratórios, além de conter um chat em tempo real para a comunicação entre os responsáveis.
+
 
 
 
