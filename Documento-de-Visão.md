@@ -1,4 +1,4 @@
-#  1.Introdução
+## #  1.Introdução
 ##   1.1 Propósito 
 Este documento tem como objetivo, definir e organizar as características sobre o desenvolvimento de um software para a reserva de laboratório. 
 ##  1.2  Escopo do produto
@@ -46,6 +46,7 @@ A forma como se dá o controle dos horários das reservas de laboratórios na in
 ## 4.0 Visão geral do produto
 ###  4.1 Perspectiva do Produto
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar o gerenciamento dos uso dos laboratórios, além de conter um chat em tempo real para a comunicação entre os responsáveis.
+
 
 
 
