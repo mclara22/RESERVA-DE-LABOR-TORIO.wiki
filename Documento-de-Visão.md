@@ -31,10 +31,10 @@ A forma como se dá o controle dos horários das reservas de laboratórios na in
 ###  Design Social
  Ter um design social, apenas contendo desenhos ilustrativos para evitar divergência entre os professores por conta das reservar dos laboratórios.
 ## 3.0 Descrições da parte interessada e do usuário
-### 3.1 Resumo da parte interessada
-| Nome   | | Descrição   |  | Responsabilidade  |
+## 3.1 Resumo da parte interessada
+| Nome | Descrição | Responsabilidades |
 
-| Equipe de desenvolvimento |
+
 
 
 
