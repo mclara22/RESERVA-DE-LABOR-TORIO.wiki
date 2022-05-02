@@ -47,7 +47,7 @@ A forma como se dá o controle dos horários das reservas de laboratórios na in
 ## 4.0 Visão geral do produto
 ###  4.1 Perspectiva do Produto
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar o gerenciamento dos uso dos laboratórios, além de conter um chat em tempo real para a comunicação entre os responsáveis.
-##5.0 Recursos do produto
+## 5.0 Recursos do produto
 ### 5.1 Verificar disponibilidade do laboratório
   Conferir a quantidade de pessoa que estarão utilizando o laboratório
    ### 5.2 Ver itens do laboratório
