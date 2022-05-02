@@ -30,14 +30,6 @@ A forma como se dá o controle dos horários das reservas de laboratórios na in
  O software oferece um sistema de mensagens onde os professores podem se comunicar e combinar os horários de uso dos laboratórios.
 ###  Design Social
  Ter um design social, apenas contendo desenhos ilustrativos para evitar divergência entre os professores por conta das reservar dos laboratórios.
-### Verificar disponibilidade do laboratório
-  Conferir a quantidade de pessoa que estarão utilizando o laboratório
-   ### Ver itens do laboratório
-   A verificação de aparelhos (computadores,televisão,datashow,etc)
-### Login do sistema 
-A utilização de acesso no dispositivo do servidor e do aluno
-### Reservar laboratório
-A reserva ficará somente para o servidor(Docente e técnico),no qual será gerada uma notificação
 
 ## 3.0 Descrições da parte interessada e do usuário
 ## 3.1 Resumo da parte interessada
@@ -56,7 +48,14 @@ A reserva ficará somente para o servidor(Docente e técnico),no qual será gera
 ###  4.1 Perspectiva do Produto
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar o gerenciamento dos uso dos laboratórios, além de conter um chat em tempo real para a comunicação entre os responsáveis.
 
-
+### Verificar disponibilidade do laboratório
+  Conferir a quantidade de pessoa que estarão utilizando o laboratório
+   ### Ver itens do laboratório
+   A verificação de aparelhos (computadores,televisão,datashow,etc)
+### Login do sistema 
+A utilização de acesso no dispositivo do servidor e do aluno
+### Reservar laboratório
+A reserva ficará somente para o servidor(Docente e técnico),no qual será gerada uma notificação
 
 
 
