@@ -47,11 +47,11 @@ A forma como se dá o controle dos horários das reservas de laboratórios na in
 ## 4.0 Recursos do produto
 ### 4.1 Verificar disponibilidade do laboratório
   Conferir a quantidade de pessoa que estarão utilizando o laboratório
-   ### 5.2 Ver itens do laboratório
+   ### 4.2 Ver itens do laboratório
    A verificação de aparelhos (computadores,televisão,datashow,etc)
-### 5.3 Login do sistema 
+### 4.3 Login do sistema 
 A utilização de acesso no dispositivo do servidor e do aluno
-### 5.4 Reservar laboratório
+### 4.4 Reservar laboratório
 A reserva ficará somente para o servidor(Docente e técnico),no qual será gerada uma notificação
 
 
