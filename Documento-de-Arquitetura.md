@@ -21,10 +21,10 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Caso de Uso          |  Descrição  |
 | ------------------- | ------------------- |
 |Visualizar informação do laboratório |  |
-|verificar a disponibilidade do laboratório |  Célula de conteúdo |
-|Ver itens do laboratório |  Célula de conteúdo |
-| Login do sistema |  Célula de conteúdo |
-| Reserva de laboratório |  Célula de conteúdo |
+|verificar a disponibilidade do laboratório |Verificar se está  |
+|Ver itens do laboratório |  A quantidade de itens e qual deles contém no laboratório |
+| Login do sistema |  Acesso ao site para logar a conta  |
+| Reserva de laboratório |   |
 
 
 
