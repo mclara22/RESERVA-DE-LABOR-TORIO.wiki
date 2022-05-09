@@ -4,8 +4,28 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 ## 2. Visão dos Casos de Uso
-![AQUI CONTEM UMA IMAGEM]
-(https://app.diagrams.net/?src=about)
+![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/102624462/167486504-a061705d-c603-41c1-b19d-e62c320532ff.png)
+
+
+
+
+## 2.1 Atores de Casos de Uso
+| Nome | Descrição |
+|--|--|
+| Alunos | O aluno irá visualizar as informações do laboratório e poderá fazer o seu login no sistema | 
+| Servidor técnico |O servidor pode consular os dados do laboratório , também poderá fazer o login 
+| Servidor docente|O docente pode consultar os dados do laboratório,fazer login e reserva|
+| Sistema |  No sistema será gerado uma notificação quando o técnico fazer a reserva |
+
+## 2.2  Descrições de Casos de Uso
+|Caso de Uso          |  Descrição  |
+| ------------------- | ------------------- |
+|Visualizar informação do laboratório |  |
+|verificar a disponibilidade do laboratório |  Célula de conteúdo |
+|Ver itens do laboratório |  Célula de conteúdo |
+| Login do sistema |  Célula de conteúdo |
+| Reserva de laboratório |  Célula de conteúdo |
+
 
 
 
