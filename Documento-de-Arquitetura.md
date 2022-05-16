@@ -20,7 +20,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.2  Descrições de Casos de Uso
 |Caso de Uso          |  Descrição  |
 | ------------------- | ------------------- |
-|Visualizar informação do laboratório |  |
+|Visualizar informação do laboratório |  | Visualizar dados do laboratório (tipo, local e disponibilidade) |
 |Verificar a disponibilidade do laboratório |Verificar se o laboratório está disponível |
 |Ver itens do laboratório |  A quantidade de itens e qual deles contém no laboratório |
 | Login do sistema |  Acesso ao site para logar a conta  |
