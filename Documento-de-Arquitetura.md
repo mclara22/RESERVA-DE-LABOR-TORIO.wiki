@@ -25,7 +25,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Ver itens do laboratório |  A quantidade de itens e qual deles contém no laboratório |
 | Login do sistema |  Acesso ao site para logar a conta  |
 | Reserva de laboratório | Registrar a hora e dia de entrada e saída dos usuários  |
-| Gerar notificação de reserva | Notifica o usuário que uma reserva foi feita | 
+| Gerar notificação de reserva | Notifica o usuário por e-mail que uma reserva foi feita | 
 
 
 
