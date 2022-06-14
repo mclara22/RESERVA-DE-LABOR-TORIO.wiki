@@ -1,7 +1,7 @@
 ## Histórias de Usuário
 |   Identificador     |     História        |      Pontuação     |
 | ------------------- | ------------------- |--------------------|
-|   US01              | Eu como aluno desejo visualizar informações do laboratório. | 0|
+|   USO1              | Eu como aluno desejo visualizar informações do laboratório. | 0|
 |   USO2              | Eu como aluno desejo fazer login no sistema.   |0 |
 |   USO3              | Eu como servidor  desejo visualizar informações do laboratório.|0|  
 |   USO4              | Eu como servidor  desejo verificar disponibilidade do laboratório.|0|
