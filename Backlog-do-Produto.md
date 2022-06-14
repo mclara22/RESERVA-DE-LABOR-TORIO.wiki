@@ -11,7 +11,7 @@
 
 # Planejamento da Release  
 ## Release 01 - Visualizar informações do laboratório
-> Data Início: 10-02-2022. Data Fim: 20-06-2022
+> Data Início: 10-02-2022. Data Fim: 20-03-2022
 ### Histórias 
 * USO1 - Manter(cadastrar,deletar, editar e consultar)login
 * USO2 - Manter Laboratório
@@ -24,7 +24,7 @@
 
 # Reservar Laboratório
 ## Release 02 - Reservar laboratório
-> Data Início: 02-04-2022. Data Fim: 15-08-2022
+> Data Início: 02-04-2022. Data Fim: 15-05-2022
 ### Histórias
 * USO7 - reservar laboratório
 
