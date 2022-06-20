@@ -25,14 +25,23 @@
 
 
 
-# Reservar Laboratório
+
 ## Release 02 - Reservar laboratório
 > Data Início: 02-04-2022. Data Fim: 15-05-2022
 ### Histórias
-* USO7 - reservar laboratório
+* USO7 - Reservar laboratório
 
 ### Valor agregado
 * O usuário conseguirá realizar uma reserva em algum laboratório.
 
 ![Captura de tela de 2022-06-20 15-09-20](https://user-images.githubusercontent.com/102925827/174660228-e94ddac7-75c3-4f9f-8e59-20936b918294.png)
+
+# Release 03 - Verificar disponibilidade do laboratório
+> Data Início: 05-02-2002. Data Fim: 20-04-2002
+### Histórias
+* USO4 - Verficar disponiblidade do laboratório
+
+### Valor agregado
+* O usuário conseguirá verificar disponibilidade do laboratório
+
 
