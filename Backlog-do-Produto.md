@@ -21,9 +21,9 @@
 ### Valor Agregado
 * O usuário conseguirá realizar ações básicas(cadastrar, deletar, editar e consultar) informações no sistema.
 * O usuário conseguirá visualizar informações do laboratório
-[planningpoker-export-abinHt3B0ouJETQiE05GjwcQZKcazw1D-stories.csv](https://github.com/mclara22/RESERVA-DE-LABOR-TORIO/files/8942470/planningpoker-export-abinHt3B0ouJETQiE05GjwcQZKcazw1D-stories.csv)
 
 
+[planningpoker-export-abinHt3B0ouJETQiE05GjwcQZKcazw1D-stories (1).csv](https://github.com/mclara22/RESERVA-DE-LABOR-TORIO/files/8942505/planningpoker-export-abinHt3B0ouJETQiE05GjwcQZKcazw1D-stories.1.csv)
 
 
 # Reservar Laboratório
@@ -32,7 +32,5 @@
 ### Histórias
 * USO7 - reservar laboratório
 
-
 ### Valor agregado
 * O usuário conseguirá realizar uma reserva em algum laboratório. 
-
