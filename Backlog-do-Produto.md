@@ -31,4 +31,6 @@
 * USO7 - reservar laboratório
 
 ### Valor agregado
-* O usuário conseguirá realizar uma reserva em algum laboratório. 
+* O usuário conseguirá realizar uma reserva em algum laboratório.
+![Captura de tela de 2022-06-20 15-09-20](https://user-images.githubusercontent.com/102925827/174658201-10b09bbd-14f3-4181-8cb2-99359e782a34.png)
+
