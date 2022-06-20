@@ -22,9 +22,7 @@
 * O usuário conseguirá realizar ações básicas(cadastrar, deletar, editar e consultar) informações no sistema.
 * O usuário conseguirá visualizar informações do laboratório
 
-
-[planningpoker-export-abinHt3B0ouJETQiE05GjwcQZKcazw1D-stories (1).csv](https://github.com/mclara22/RESERVA-DE-LABOR-TORIO/files/8942505/planningpoker-export-abinHt3B0ouJETQiE05GjwcQZKcazw1D-stories.1.csv)
-
+![Captura de tela de 2022-06-20 14-50-43(2)](https://user-images.githubusercontent.com/102925827/174656771-cba4ce4b-c9a3-440a-b86f-c22af37f59ee.png)
 
 # Reservar Laboratório
 ## Release 02 - Reservar laboratório
