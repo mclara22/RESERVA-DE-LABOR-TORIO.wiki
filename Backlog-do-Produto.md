@@ -21,8 +21,9 @@
 ### Valor Agregado
 * O usuário conseguirá realizar ações básicas(cadastrar, deletar, editar e consultar) informações no sistema.
 * O usuário conseguirá visualizar informações do laboratório
+![Captura de tela de 2022-06-20 14-53-12](https://user-images.githubusercontent.com/102925827/174659826-72d26546-8477-41fc-b6bd-efecafbb4c08.png)
 
-![Captura de tela de 2022-06-20 15-15-38](https://user-images.githubusercontent.com/102925827/174658970-c89b0c8c-d0de-4da3-a379-85416728c0e1.png)
+
 
 # Reservar Laboratório
 ## Release 02 - Reservar laboratório
@@ -33,4 +34,5 @@
 ### Valor agregado
 * O usuário conseguirá realizar uma reserva em algum laboratório.
 
-![Captura de tela de 2022-06-20 15-09-20](https://user-images.githubusercontent.com/102925827/174658201-10b09bbd-14f3-4181-8cb2-99359e782a34.png)
+![Captura de tela de 2022-06-20 15-09-20](https://user-images.githubusercontent.com/102925827/174660228-e94ddac7-75c3-4f9f-8e59-20936b918294.png)
+
