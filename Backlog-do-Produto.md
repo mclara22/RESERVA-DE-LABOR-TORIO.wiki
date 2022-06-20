@@ -21,12 +21,17 @@
 ### Valor Agregado
 * O usuário conseguirá realizar ações básicas(cadastrar, deletar, editar e consultar) informações no sistema.
 * O usuário conseguirá visualizar informações do laboratório
+[planningpoker-export-abinHt3B0ouJETQiE05GjwcQZKcazw1D-stories.csv](https://github.com/mclara22/RESERVA-DE-LABOR-TORIO/files/8942470/planningpoker-export-abinHt3B0ouJETQiE05GjwcQZKcazw1D-stories.csv)
+
+
+
 
 # Reservar Laboratório
 ## Release 02 - Reservar laboratório
 > Data Início: 02-04-2022. Data Fim: 15-05-2022
 ### Histórias
 * USO7 - reservar laboratório
+
 
 ### Valor agregado
 * O usuário conseguirá realizar uma reserva em algum laboratório. 
