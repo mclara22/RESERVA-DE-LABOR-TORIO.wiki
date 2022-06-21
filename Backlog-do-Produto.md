@@ -40,5 +40,6 @@
 
 ### Valor agregado
 * O usuário conseguirá verificar disponibilidade do laboratório
+![Captura de tela de 2022-06-21 13-40-50](https://user-images.githubusercontent.com/102925827/174853596-d9faa5f3-892d-408e-ab8d-c3399e94c58e.png)
 
 
