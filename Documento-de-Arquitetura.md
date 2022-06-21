@@ -27,8 +27,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Reserva de laboratório | Registrar a hora e dia de entrada e saída dos usuários  |
 | Gerar notificação de reserva | Notifica o usuário por e-mail que uma reserva foi feita | 
 
+# 3. Visão Lógica
+## 3.1 Classes
 
-
-
+![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/102925827/174860441-3e1be4ed-6908-4e2c-9b25-d8ed30a67556.png)
 
 
