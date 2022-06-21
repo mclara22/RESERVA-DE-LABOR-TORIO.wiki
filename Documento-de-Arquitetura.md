@@ -29,6 +29,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 # 3. Visão Lógica
 ## 3.1 Classes
+![kelly drawio](https://user-images.githubusercontent.com/102925827/174867795-eb9d7483-8e1b-410a-8007-4bb7d8e0699c.png)
 
 
 
