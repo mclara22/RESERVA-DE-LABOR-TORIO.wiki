@@ -21,10 +21,7 @@
 ### Valor Agregado
 * O usuário conseguirá realizar ações básicas(cadastrar, deletar, editar e consultar) informações no sistema.
 * O usuário conseguirá visualizar informações do laboratório
-![Captura de tela de 2022-06-20 14-53-12](https://user-images.githubusercontent.com/102925827/174659826-72d26546-8477-41fc-b6bd-efecafbb4c08.png)
-
-
-
+![Captura de tela de 2022-06-21 13-26-40](https://user-images.githubusercontent.com/102925827/174850647-25a9fc01-0ea9-49c9-a873-d79e93aee7cf.png)
 
 ## Release 02 - Reservar laboratório
 > Data Início: 02-04-2022. Data Fim: 15-05-2022
